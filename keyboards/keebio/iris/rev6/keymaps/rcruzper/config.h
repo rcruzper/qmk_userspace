@@ -2,6 +2,8 @@
 // #define QUICK_TAP_TERM 0
 #define TAPPING_TERM 200
 
+#define PERMISSIVE_HOLD_PER_KEY
+
 // Limits the max. amount of layers to 8 to save firmware memory.
 #define LAYER_STATE_8BIT
 
